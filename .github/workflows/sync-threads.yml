@@ -1,0 +1,69 @@
+name: Sync Threads Feed
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch recent Threads via Meta Threads API
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+        run: |
+          if [ -z "$THREADS_ACCESS_TOKEN" ]; then
+            echo "THREADS_ACCESS_TOKEN secret is not set; skipping sync."
+            exit 0
+          fi
+          python3 - << 'EOF'
+          import json, os, urllib.request
+          from datetime import datetime, timezone
+
+          token = os.environ["THREADS_ACCESS_TOKEN"]
+          url = (
+              "https://graph.threads.net/v1.0/me/threads"
+              "?fields=id,text,media_type,media_url,permalink,timestamp&limit=5"
+          )
+          req = urllib.request.Request(
+              url,
+              headers={"Authorization": f"Bearer {token}"},
+          )
+          try:
+              with urllib.request.urlopen(req, timeout=20) as resp:
+                  payload = json.load(resp)
+          except Exception as exc:
+              raise SystemExit(f"Threads API request failed: {type(exc).__name__}")
+
+          safe_posts = []
+          for item in payload.get("data", [])[:5]:
+              permalink = item.get("permalink", "")
+              if isinstance(permalink, str) and permalink.startswith("https://"):
+                  safe_posts.append({
+                      "id": str(item.get("id", "")),
+                      "text": str(item.get("text", ""))[:500],
+                      "permalink": permalink,
+                      "timestamp": str(item.get("timestamp", "")),
+                  })
+
+          out = {
+              "username": "tumultuous_shreyas",
+              "profile_url": "https://www.threads.com/@tumultuous_shreyas",
+              "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "posts": safe_posts,
+          }
+          with open("data/threads.json", "w", encoding="utf-8") as f:
+              json.dump(out, f, indent=2)
+          EOF
+
+      - name: Commit updated data/threads.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --quiet data/threads.json || (git add data/threads.json && git commit -m "chore: sync recent threads" && git push)

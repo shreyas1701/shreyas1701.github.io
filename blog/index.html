@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — Shreyas Vaidyanath</title>
+  <meta name="description" content="Chronological blog posts by Shreyas Vaidyanath — stories, learning reflections, hackathon builds, time-series modeling, and deep learning experiments.">
+  <link rel="shortcut icon" type="image/x-icon" href="/images/favicon.ico">
+  <link rel="icon" type="image/png" sizes="140x140" href="/images/favicon-jekyll-140x140.png">
+  <link rel="apple-touch-icon" href="/images/favicon-jekyll-140x140.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = (stored === 'light' || stored === 'dark') ? stored : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img class="brand-emblem" src="/images/favicon-jekyll-140x140.png" alt="shreyas1701 emblem" width="32" height="32">
+        <span>Shreyas Vaidyanath</span>
+        <span class="brand-handle mono">@shreyas1701</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/#focus">Focus</a>
+        <a href="/projects/">Projects</a>
+        <a href="/#experience">Experience</a>
+        <a class="is-active" href="/blog/">Blog</a>
+        <a href="/foodpost/">Food &amp; More</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme" aria-pressed="false">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span class="theme-label-light">Dark</span>
+          <span class="theme-label-dark">Light</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <span class="section-kicker">Chronological Journal &middot; @shreyas1701 &middot; #DataKnight</span>
+        <h1>Blog</h1>
+        <p>
+          All posts in chronological order—from building this Jekyll site brick by brick and learning Python in 21 days to HackathonCLT, time-series modeling, and image classification. Each post includes its full write-up and Disqus comment thread. Also on
+          <a href="https://medium.com/@shreyas1701" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline;">Medium</a> and
+          <a href="https://www.twitter.com/shreyas1701" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: underline;">X / @shreyas1701</a>.
+        </p>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="article-stream">
+            <article id="image-classification-code" class="post-card">
+              <div class="post-meta-row">
+                <span>Feb 19, 2019</span>
+                <span class="badge">Tensorflow-Keras</span>
+                <span class="badge">Convolution Neural Net</span>
+                <span class="badge">Deep Learning</span>
+              </div>
+              <h2><a href="/blogs/2019/02/19/Image-Classification-Code/">Image classification Part 2</a></h2>
+              <div class="post-prose">
+                <p>Image Classification using Tensorflow &amp; Keras</p>
+                <p>
+                  In this project to teach the computer to recognize images and classify them into one of the 2 categories viz Mountain Bike and Road Bike, we build a convolutional neural network using <code>tf.keras</code> layers on 200 balanced images (990 &times; 580 pixels) and train it to 100% accuracy.
+                </p>
+                <div class="hero-links" style="margin-top: 0.25rem;">
+                  <a href="/blogs/2019/02/19/Image-Classification-Code/">Read More &amp; Comments &rarr;</a>
+                  <a href="/blogs/2019/02/19/Image-Classification-Code/#disqus_thread">Disqus Thread</a>
+                </div>
+              </div>
+            </article>
+
+            <article id="image-classification" class="post-card">
+              <div class="post-meta-row">
+                <span>Feb 17, 2019</span>
+                <span class="badge">Tensorflow-Keras</span>
+                <span class="badge">Convolution Neural Net</span>
+                <span class="badge">Deep Learning</span>
+              </div>
+              <h2><a href="/blogs/2019/02/17/Image-Classification/">Image Classification Part 1</a></h2>
+              <div class="post-prose">
+                <p>Hello Internet World! Back with an exciting topic!</p>
+                <p>
+                  Recent advances in deep learning made tasks such as Image and speech recognition possible. This post introduces a <em>Keras based Convolution Neural Net</em> for classifying Mountain Bike and Road Bikes from scratch, along with the tutorials, activation function notes, and reference walkthroughs that helped me build it.
+                </p>
+                <div class="hero-links" style="margin-top: 0.25rem;">
+                  <a href="/blogs/2019/02/17/Image-Classification/">Read More &amp; Comments &rarr;</a>
+                  <a href="/blogs/2019/02/17/Image-Classification/#disqus_thread">Disqus Thread</a>
+                </div>
+              </div>
+            </article>
+
+            <article id="time-series-modelling" class="post-card">
+              <div class="post-meta-row">
+                <span>Jan 14, 2019</span>
+                <span class="badge">Time-Series Data Analysis</span>
+                <span class="badge">Predictive Modelling</span>
+                <span class="badge">Statistics</span>
+              </div>
+              <h2><a href="/blogs/2019/01/14/Time-Series-Modelling/">Time-Series Modelling &amp; Analysis</a></h2>
+              <div class="post-prose">
+                <p>QVC Data Analysis &amp; Time Series Modelling</p>
+                <p>
+                  QVC is a video and ecommerce retailer with a live broadcast that reaches nearly 300 million homes worldwide. This post explores how Products, Social Media, and Campaigning components drive product sales using WordClouds, sentiment analysis, and ARIMA time-series forecasting.
+                </p>
+                <div class="hero-links" style="margin-top: 0.25rem;">
+                  <a href="/blogs/2019/01/14/Time-Series-Modelling/">Read More &amp; Comments &rarr;</a>
+                  <a href="/blogs/2019/01/14/Time-Series-Modelling/#disqus_thread">Disqus Thread</a>
+                </div>
+              </div>
+            </article>
+
+            <article id="hackathonclt2018" class="post-card">
+              <div class="post-meta-row">
+                <span>Dec 27, 2018</span>
+                <span class="badge badge-accent">Runner-Up &middot; Hack Category</span>
+              </div>
+              <h2><a href="/blogs/2018/12/27/HackathonCLT2018/">HACKATHONCLT MMXVIII -Runners Up in the Hack Category</a></h2>
+              <div class="post-prose">
+                <p>To find solutions to charlotte&rsquo;s economic mobility crisis</p>
+                <p>
+                  HackathonCLT was created in 2013 by Tresata as the country&rsquo;s first-ever Big Data Hackathon, to spark ongoing conversations and opportunities in Charlotte&rsquo;s growing technology scene. Our team competed in the Hack Category using correlation analysis, stepwise regression, and logistic regression to model affordable housing prices.
+                </p>
+                <div class="hero-links" style="margin-top: 0.25rem;">
+                  <a href="/blogs/2018/12/27/HackathonCLT2018/">Read More &amp; Comments &rarr;</a>
+                  <a href="/blogs/2018/12/27/HackathonCLT2018/#disqus_thread">Disqus Thread</a>
+                </div>
+              </div>
+            </article>
+
+            <article id="the-game-changer" class="post-card">
+              <div class="post-meta-row">
+                <span>Dec 11, 2018</span>
+                <span class="badge">Reflections</span>
+                <span class="badge">Python</span>
+              </div>
+              <h2><a href="/blogs/2018/12/11/The-Game-Changer/">The Game Changer</a></h2>
+              <div class="post-prose">
+                <p>Hello Internet World! Longest time to make this post!</p>
+                <p>
+                  There comes a time in every individual&rsquo;s life when he/she comes across an event which totally changes his/her perspective. Here I share my game-changing moment at HACKATHONCLT MMXVIII in Charlotte and my 5 steps for learning Python in 21 days.
+                </p>
+                <div class="hero-links" style="margin-top: 0.25rem;">
+                  <a href="/blogs/2018/12/11/The-Game-Changer/">Read More &amp; Comments &rarr;</a>
+                  <a href="/blogs/2018/12/11/The-Game-Changer/#disqus_thread">Disqus Thread</a>
+                </div>
+              </div>
+            </article>
+
+            <article id="hello-world" class="post-card">
+              <div class="post-meta-row">
+                <span>Nov 20, 2018</span>
+                <span class="badge">Origin Post</span>
+                <span class="badge">#DataKnight</span>
+              </div>
+              <h2><a href="/blogs/2018/11/20/Hello-World/">Hello World</a></h2>
+              <div class="post-prose">
+                <p>Say Whattttt?! Hello to the Internet World!!</p>
+                <p>
+                  Till yesterday I was unaware of what in the world Jekyll is. And today it seems I am writing my first blog using it—starting a new journey of learning, Data Science and Analytics, and becoming the <code>#DataKnight</code> Gotham deserves.
+                </p>
+                <div class="hero-links" style="margin-top: 0.25rem;">
+                  <a href="/blogs/2018/11/20/Hello-World/">Read More &amp; Comments &rarr;</a>
+                  <a href="/blogs/2018/11/20/Hello-World/#disqus_thread">Disqus Thread</a>
+                </div>
+              </div>
+            </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Shreyas Vaidyanath (<span class="mono">tumultuous_shreyas</span>) &middot; Emblem by Prajeeth Nair</p>
+      <div class="footer-social social-svg-row">
+        <a class="social-svg-link" href="mailto:shreyasmailbox17@gmail.com" aria-label="Email" title="Email">
+          <i class="svg-icon email" aria-hidden="true"></i>
+        </a>
+        <a class="social-svg-link" href="https://github.com/shreyas1701" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+          <i class="svg-icon github" aria-hidden="true"></i>
+        </a>
+        <a class="social-svg-link" href="https://www.linkedin.com/in/shreyasvaidyanath" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+          <i class="svg-icon linkedin" aria-hidden="true"></i>
+        </a>
+        <a class="social-svg-link" href="https://www.twitter.com/shreyas1701" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter" title="X / @shreyas1701">
+          <i class="svg-icon twitter" aria-hidden="true"></i>
+        </a>
+          <a class="social-svg-link" href="https://www.threads.com/@tumultuous_shreyas" target="_blank" rel="noopener noreferrer" aria-label="Threads (@tumultuous_shreyas)" title="Threads (@tumultuous_shreyas)">
+            <i class="svg-icon threads" aria-hidden="true"></i>
+          </a>
+        <a class="social-svg-link" href="https://medium.com/@shreyas1701" target="_blank" rel="noopener noreferrer" aria-label="Medium" title="Medium">
+          <i class="svg-icon medium" aria-hidden="true"></i>
+        </a>
+        <a href="https://github.com/shreyas1701/shreyas1701.github.io" target="_blank" rel="noopener noreferrer" class="footer-source">Source</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

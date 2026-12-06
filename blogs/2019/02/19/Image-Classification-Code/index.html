@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image classification Part 2 — Shreyas Vaidyanath</title>
+  <meta name="description" content="Image Classification using Tensorflow &amp; Keras">
+  <link rel="shortcut icon" type="image/x-icon" href="/images/favicon.ico">
+  <link rel="icon" type="image/png" sizes="140x140" href="/images/favicon-jekyll-140x140.png">
+  <link rel="apple-touch-icon" href="/images/favicon-jekyll-140x140.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = (stored === 'light' || stored === 'dark') ? stored : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img class="brand-emblem" src="/images/favicon-jekyll-140x140.png" alt="shreyas1701 emblem" width="32" height="32">
+        <span>Shreyas Vaidyanath</span>
+        <span class="brand-handle mono">@shreyas1701</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/#focus">Focus</a>
+        <a href="/projects/">Projects</a>
+        <a href="/#experience">Experience</a>
+        <a class="is-active" href="/blog/">Blog</a>
+        <a href="/foodpost/">Food &amp; More</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme" aria-pressed="false">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span class="theme-label-light">Dark</span>
+          <span class="theme-label-dark">Light</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="container" style="padding-top: 2.25rem; padding-bottom: 3.5rem;">
+      <a class="post-back-link" href="/blog/">&larr; Back to Blog</a>
+
+      <article class="post-card">
+        <div class="post-meta-row">
+          <span>Feb 19, 2019</span>
+          <span class="badge">Tensorflow-Keras</span> <span class="badge">Convolution Neural Net</span> <span class="badge">Deep Learning</span>
+        </div>
+        <h1 style="font-family: var(--font-display); font-size: clamp(1.65rem, 3vw, 2.15rem); font-weight: 700; letter-spacing: -0.025em; margin-bottom: 1.15rem;">Image classification Part 2</h1>
+
+        <div class="post-prose">
+          <p>Image Classification using Tensorflow &amp; Keras</p>
+
+          <p>In this project to teach the computer to recognize images and classify them into one of the 2 categories viz</p>
+          <ul>
+            <li>Mountain Bike</li>
+            <li>Road Bike</li>
+          </ul>
+
+          <p>We all know that Keras has been integrated into Tensorflow, it is wiser to build your network using tf.keras and insert anything you want in the network using pure TensorFlow.</p>
+
+          <p>
+            We decided to use the mountain bike/road bike dataset that consists of 200 images sized 990 x 580 pixels. The training dataset contains 2 classes that are mutually exclusive (do not overlap)with each class containing 100 images. The test dataset contains 10 images with both classes.
+            Here are a few pictures were taken from the dataset:
+          </p>
+
+          <p><img src="/images/projects/proj-3/inputimages.PNG" alt="Input Images" title="Mountain Bike Images"></p>
+
+          <p>
+            This project utilizes tf.keras and creates the classifier model using Keras layers.
+            Here&rsquo;s how the model with tf.keras layer looks like:
+          </p>
+
+<pre><code class="language-python">model = keras.Sequential([
+keras.layers.Conv2D(32,3, input_shape = (64, 64, 3), activation = 'relu'),
+keras.layers.Conv2D(32,3, activation = 'relu'),
+keras.layers.MaxPool2D(strides=2),
+keras.layers.Conv2D(32,3, activation = 'relu'),
+keras.layers.Conv2D(32,3, activation = 'relu'),
+keras.layers.MaxPool2D(strides=2),
+keras.layers.Conv2D(32,3, activation = 'relu'),
+keras.layers.MaxPool2D(strides=2),
+keras.layers.Flatten(),
+keras.layers.Dense(32, activation='relu'),
+keras.layers.Dense(16, activation='relu'),
+keras.layers.Dense(2, activation='softmax'),
+])</code></pre>
+
+          <p>
+            Just by tweaking some activation functions and loss functions you can get an accuracy as good as the
+            Google&rsquo;s Inception model.
+          </p>
+
+<pre><code class="language-python"># Compiling the model
+model.compile(optimizer=Opt, 
+              loss ='categorical_crossentropy',
+              metrics=['accuracy'])
+# Fit the model
+model.fit(x,y,epochs=EPOCHS)
+print('End of Training')</code></pre>
+
+<pre><code class="language-python">Epoch 1/20
+200/200 [======] - 4s 18ms/step - loss: 2.7821 - acc: 0.4700
+Epoch 2/20
+200/200 [======] - 3s 13ms/step - loss: 0.6784 - acc: 0.5700
+Epoch 3/20
+200/200 [======] - 3s 13ms/step - loss: 0.5543 - acc: 0.8150
+Epoch 4/20
+200/200 [======] - 3s 13ms/step - loss: 0.3760 - acc: 0.9800
+.
+.
+200/200 [======] - 3s 13ms/step - loss: 7.5560e-05 - acc: 1.0000
+Epoch 17/20
+200/200 [======] - 3s 13ms/step - loss: 5.7742e-05 - acc: 1.0000
+Epoch 18/20
+200/200 [======] - 3s 13ms/step - loss: 4.2686e-05 - acc: 1.0000
+Epoch 19/20
+200/200 [======] - 3s 13ms/step - loss: 3.4039e-05 - acc: 1.0000
+Epoch 20/20
+200/200 [======] - 3s 13ms/step - loss: 3.0814e-05 - acc: 1.0000
+End of Training</code></pre>
+
+          <p><img src="/images/projects/proj-3/tfkerasoutput.png" alt="Model Results" title="Prediction with Confidence"></p>
+
+          <p>We were able to build an artificial convolutional neural network that can recognize images with an accuracy of 100% using TensorFlow. We performed pre-processing tasks on the images to make the model more generic, split the dataset into a number of batches and finally build and train the model.</p>
+
+          <p>Check <a href="https://github.com/shreyas1701/Tensorflow-Keras-Image-Classification" target="_blank" rel="noopener noreferrer">github repo</a> for code and analysis.</p>
+        </div>
+
+        <div class="post-date">
+          Written on February 19, 2019
+        </div>
+
+        <div class="comments">
+          <div id="disqus_thread"></div>
+          <script type="text/javascript">
+            var disqus_shortname = 'shreyas1701';
+            (function() {
+              var dsq = document.createElement('script'); dsq.type = 'text/javascript'; dsq.async = true;
+              dsq.src = '//' + disqus_shortname + '.disqus.com/embed.js';
+              (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(dsq);
+            })();
+          </script>
+          <noscript>Please enable JavaScript to view the <a href="http://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Shreyas Vaidyanath (<span class="mono">tumultuous_shreyas</span>) &middot; Emblem by Prajeeth Nair</p>
+      <div class="footer-social social-svg-row">
+        <a class="social-svg-link" href="mailto:shreyasmailbox17@gmail.com" aria-label="Email" title="Email">
+          <i class="svg-icon email" aria-hidden="true"></i>
+        </a>
+        <a class="social-svg-link" href="https://github.com/shreyas1701" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+          <i class="svg-icon github" aria-hidden="true"></i>
+        </a>
+        <a class="social-svg-link" href="https://www.linkedin.com/in/shreyasvaidyanath" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+          <i class="svg-icon linkedin" aria-hidden="true"></i>
+        </a>
+        <a class="social-svg-link" href="https://www.twitter.com/shreyas1701" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter" title="X / @shreyas1701">
+          <i class="svg-icon twitter" aria-hidden="true"></i>
+        </a>
+          <a class="social-svg-link" href="https://www.threads.com/@tumultuous_shreyas" target="_blank" rel="noopener noreferrer" aria-label="Threads (@tumultuous_shreyas)" title="Threads (@tumultuous_shreyas)">
+            <i class="svg-icon threads" aria-hidden="true"></i>
+          </a>
+        <a class="social-svg-link" href="https://medium.com/@shreyas1701" target="_blank" rel="noopener noreferrer" aria-label="Medium" title="Medium">
+          <i class="svg-icon medium" aria-hidden="true"></i>
+        </a>
+        <a href="https://github.com/shreyas1701/shreyas1701.github.io" target="_blank" rel="noopener noreferrer" class="footer-source">Source</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

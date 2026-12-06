@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Shreyas Vaidyanath — Engineering &amp; Blog</title>
+  <subtitle>Senior Data &amp; AI Systems Engineer</subtitle>
+  <link href="https://shreyas1701.github.io/feed.xml" rel="self"/>
+  <link href="https://shreyas1701.github.io/"/>
+  <updated>2026-12-07T00:00:00Z</updated>
+  <id>https://shreyas1701.github.io/</id>
+  <author>
+    <name>Shreyas Vaidyanath</name>
+  </author>
+  <entry>
+    <title>Image classification Part 2</title>
+    <link href="https://shreyas1701.github.io/blogs/2019/02/19/Image-Classification-Code/"/>
+    <updated>2019-02-19T00:00:00Z</updated>
+    <id>https://shreyas1701.github.io/blogs/2019/02/19/Image-Classification-Code/</id>
+    <summary>Image Classification using Tensorflow &amp; Keras</summary>
+  </entry>
+  <entry>
+    <title>Image Classification Part 1</title>
+    <link href="https://shreyas1701.github.io/blogs/2019/02/17/Image-Classification/"/>
+    <updated>2019-02-17T00:00:00Z</updated>
+    <id>https://shreyas1701.github.io/blogs/2019/02/17/Image-Classification/</id>
+    <summary>Keras based Convolution Neural Net for image classification from scratch.</summary>
+  </entry>
+  <entry>
+    <title>Time-Series Modelling &amp; Analysis</title>
+    <link href="https://shreyas1701.github.io/blogs/2019/01/14/Time-Series-Modelling/"/>
+    <updated>2019-01-14T00:00:00Z</updated>
+    <id>https://shreyas1701.github.io/blogs/2019/01/14/Time-Series-Modelling/</id>
+    <summary>QVC Data Analysis &amp; Time Series Modelling using ARIMA.</summary>
+  </entry>
+  <entry>
+    <title>HACKATHONCLT MMXVIII -Runners Up in the Hack Category</title>
+    <link href="https://shreyas1701.github.io/blogs/2018/12/27/HackathonCLT2018/"/>
+    <updated>2018-12-27T00:00:00Z</updated>
+    <id>https://shreyas1701.github.io/blogs/2018/12/27/HackathonCLT2018/</id>
+    <summary>To find solutions to Charlotte's economic mobility crisis.</summary>
+  </entry>
+  <entry>
+    <title>The Game Changer</title>
+    <link href="https://shreyas1701.github.io/blogs/2018/12/11/The-Game-Changer/"/>
+    <updated>2018-12-11T00:00:00Z</updated>
+    <id>https://shreyas1701.github.io/blogs/2018/12/11/The-Game-Changer/</id>
+    <summary>HackathonCLT MMXVIII reflection and learning Python in 21 days.</summary>
+  </entry>
+  <entry>
+    <title>Hello World</title>
+    <link href="https://shreyas1701.github.io/blogs/2018/11/20/Hello-World/"/>
+    <updated>2018-11-20T00:00:00Z</updated>
+    <id>https://shreyas1701.github.io/blogs/2018/11/20/Hello-World/</id>
+    <summary>First Jekyll post and start of the #DataKnight journey.</summary>
+  </entry>
+</feed>

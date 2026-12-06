@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Shreyas Vaidyanath</title>
+  <meta name="description" content="2027 roadmap data systems and archived 2018 project write-ups by Shreyas Vaidyanath.">
+  <link rel="shortcut icon" type="image/x-icon" href="/images/favicon.ico">
+  <link rel="icon" type="image/png" sizes="140x140" href="/images/favicon-jekyll-140x140.png">
+  <link rel="apple-touch-icon" href="/images/favicon-jekyll-140x140.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = (stored === 'light' || stored === 'dark') ? stored : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img class="brand-emblem" src="/images/favicon-jekyll-140x140.png" alt="shreyas1701 emblem" width="32" height="32">
+        <span>Shreyas Vaidyanath</span>
+        <span class="brand-handle mono">@shreyas1701</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/#focus">Focus</a>
+        <a class="is-active" href="/projects/">Projects</a>
+        <a href="/#experience">Experience</a>
+        <a href="/blog/">Blog</a>
+        <a href="/foodpost/">Food &amp; More</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme" aria-pressed="false">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span class="theme-label-light">Dark</span>
+          <span class="theme-label-dark">Light</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <span class="section-kicker">Projects &amp; Archive</span>
+        <h1>Engineering Projects &amp; 2027 Roadmap</h1>
+        <p>
+          Upcoming 2027 open-source data &amp; AI systems built on 100% synthetic datasets, followed by project summaries and writeups from 2018&ndash;2019 (linked directly to the full chronological posts on the <a href="/blog/" style="color: var(--accent); text-decoration: underline;">blog</a>).
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Upcoming Open-Source Builds</span>
+            <h2 class="section-title">2027 Roadmap</h2>
+          </div>
+        </div>
+
+        <div class="project-ledger">
+          <article class="project-row">
+            <div>
+              <div class="hero-links">
+                <span class="badge badge-amber">In Progress / 2027 Roadmap</span>
+                <span class="badge">100% Synthetic Data</span>
+              </div>
+              <h3 class="project-title">streaming-media-lakehouse-dbt</h3>
+              <p class="project-desc">
+                End-to-end synthetic digital media &amp; subscription lakehouse: Python event generator &rarr; Apache Beam / PySpark streaming ingestion &rarr; BigQuery partitioned and clustered tables &rarr; dbt star-schema dimensional marts &amp; automated dbt data-quality tests.
+              </p>
+            </div>
+            <div class="project-side">
+              <div class="pipeline-flow">
+                <span>Python Events</span>
+                <span class="arrow">&rarr;</span>
+                <span>Beam / PySpark</span>
+                <span class="arrow">&rarr;</span>
+                <span>BigQuery</span>
+                <span class="arrow">&rarr;</span>
+                <span>dbt Marts &amp; Tests</span>
+              </div>
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">Apache Beam</span>
+                <span class="tag">PySpark</span>
+                <span class="tag">BigQuery</span>
+                <span class="tag">dbt</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-row">
+            <div>
+              <div class="hero-links">
+                <span class="badge badge-amber">In Progress / 2027 Roadmap</span>
+                <span class="badge">100% Synthetic Data</span>
+              </div>
+              <h3 class="project-title">agentic-data-quality-copilot</h3>
+              <p class="project-desc">
+                Lightweight Python data observability &amp; automated root-cause analysis (RCA) agent using the Gemini API to detect pipeline row-count and null-rate anomalies (Z-score / IQR), inspect lineage metadata, and suggest SQL fixes.
+              </p>
+            </div>
+            <div class="project-side">
+              <div class="pipeline-flow">
+                <span>Z-Score / IQR</span>
+                <span class="arrow">&rarr;</span>
+                <span>Lineage Metadata</span>
+                <span class="arrow">&rarr;</span>
+                <span>Gemini API RCA</span>
+                <span class="arrow">&rarr;</span>
+                <span>SQL Fix</span>
+              </div>
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">Gemini API</span>
+                <span class="tag">SQL</span>
+                <span class="tag">Z-Score / IQR</span>
+                <span class="tag">Observability</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="article-stream">
+        <div class="section-header" style="margin-bottom: 0.25rem;">
+          <div>
+            <span class="section-kicker">Archive / Academic (2017–2018)</span>
+            <h2 class="section-title">Archived Projects</h2>
+          </div>
+        </div>
+
+        <!-- PROJECT 1 -->
+        <article id="project-1" class="post-card">
+          <div class="post-meta-row">
+            <span>2018</span>
+            <span class="badge badge-accent">Runner-Up · Hack Category</span>
+            <a href="/blogs/2018/12/27/HackathonCLT2018/" style="color: var(--accent);">HackathonCLT18 Post &rarr;</a>
+            <a href="/blogs/2018/12/11/The-Game-Changer/" style="color: var(--accent);">The Game Changer &rarr;</a>
+          </div>
+          <h2>HACKATHONCLT MMXVIII — Charlotte Economic Mobility &amp; Housing Affordability</h2>
+          <div class="post-prose">
+            <p>
+              Built for Tresata's HackathonCLT Big Data Hackathon (Hack Category) to analyze Charlotte's economic mobility challenge and identify levers for affordable housing prices. Judged on prediction quality and code scalability.
+            </p>
+            <div class="post-gallery">
+              <figure>
+                <img src="/images/projects/proj-1/cbrbizz.PNG" alt="Featured in cbrbizz Instagram channel">
+                <figcaption>Featured in cbrbizz Instagram channel</figcaption>
+              </figure>
+              <figure>
+                <img src="/images/projects/proj-1/HackathonCltTwitter.PNG" alt="Featured in @HackathonCLT post">
+                <figcaption>Team demo featured by @HackathonCLT</figcaption>
+              </figure>
+            </div>
+            <h3>Technical Approach</h3>
+            <ul>
+              <li><strong>Data Preparation &amp; Feature Selection:</strong> Cleaned and joined two Charlotte civic/economic datasets and ran correlation analysis to isolate key housing-price predictors.</li>
+              <li><strong>Modeling:</strong> Built both stepwise regression and logistic regression models to evaluate affordability drivers and propose targeted policy interventions.</li>
+            </ul>
+            <p>
+              <strong>Code:</strong> <a href="https://github.com/shreyas1701/HackathonCLT18" target="_blank" rel="noopener noreferrer">github.com/shreyas1701/HackathonCLT18</a>
+            </p>
+          </div>
+        </article>
+
+        <!-- PROJECT 2 -->
+        <article id="project-2" class="post-card">
+          <div class="post-meta-row">
+            <span>2018</span>
+            <span class="badge">Time-Series</span>
+            <span class="badge">ARIMA</span>
+            <span class="badge">NLP Sentiment</span>
+            <a href="/blogs/2019/01/14/Time-Series-Modelling/" style="color: var(--accent);">Time-Series Modelling Post &rarr;</a>
+          </div>
+          <h2>QVC Retail Sales Time-Series &amp; Social Sentiment Analysis</h2>
+          <div class="post-prose">
+            <p>
+              Investigated how product categories, email marketing campaigns, on-air broadcast personalities, and social media sentiment drive retail sales for QVC (reaching ~300M homes worldwide).
+            </p>
+            <div class="post-gallery">
+              <figure>
+                <img src="/images/projects/proj-2/wordcloud1.png" alt="WordCloud for positive words">
+                <figcaption>Positive social media WordCloud</figcaption>
+              </figure>
+              <figure>
+                <img src="/images/projects/proj-2/SentimentAnalysis1.png" alt="Pie chart for sentiment analysis">
+                <figcaption>Social sentiment distribution</figcaption>
+              </figure>
+            </div>
+            <div class="post-gallery post-gallery-wide">
+              <figure>
+                <img src="/images/projects/proj-2/TimeSeries1.png" alt="Decomposed time series components">
+                <figcaption>Time-series trend &amp; seasonal decomposition</figcaption>
+              </figure>
+              <figure>
+                <img src="/images/projects/proj-2/TimeSeries2.png" alt="ARIMA model result comparison">
+                <figcaption>ARIMA forecast comparison</figcaption>
+              </figure>
+            </div>
+            <h3>Key Analytical Findings</h3>
+            <ol>
+              <li>Negative social posts clustered around shipment and return workflows and exerted stronger downward pressure on sales than positive posts offset.</li>
+              <li>On-air broadcasts featuring Air_personalities correlated with significant sales lifts.</li>
+              <li>Total sales exhibited a clear seasonal climb toward March, while pausing email campaigns (even for a single month like January) measurably impacted total revenue.</li>
+            </ol>
+            <p>
+              <strong>Code:</strong> <a href="https://github.com/shreyas1701/QVC-Data-Analysis" target="_blank" rel="noopener noreferrer">github.com/shreyas1701/QVC-Data-Analysis</a>
+            </p>
+          </div>
+        </article>
+
+        <!-- PROJECT 3 -->
+        <article id="project-3" class="post-card">
+          <div class="post-meta-row">
+            <span>2018–2019</span>
+            <span class="badge">TensorFlow-Keras</span>
+            <span class="badge">CNN</span>
+            <a href="/blogs/2019/02/17/Image-Classification/" style="color: var(--accent);">Image Classification Part 1 &rarr;</a>
+            <a href="/blogs/2019/02/19/Image-Classification-Code/" style="color: var(--accent);">Part 2 (Code) &rarr;</a>
+          </div>
+          <h2>Mountain vs. Road Bike Image Classification (tf.keras CNN)</h2>
+          <div class="post-prose">
+            <p>
+              Binary Convolutional Neural Network built with <code>tf.keras</code> to classify 990 &times; 580 bike images into <strong>Mountain Bike</strong> vs. <strong>Road Bike</strong> (200 balanced training images across 2 mutually exclusive classes + 10 test images).
+            </p>
+            <div class="post-gallery">
+              <figure>
+                <img src="/images/projects/proj-3/inputimages.PNG" alt="Mountain bike input images">
+                <figcaption>Preprocessed training dataset samples</figcaption>
+              </figure>
+              <figure>
+                <img src="/images/projects/proj-3/tfkerasoutput.png" alt="Prediction with confidence">
+                <figcaption>Test inference with confidence score</figcaption>
+              </figure>
+            </div>
+<pre>model = keras.Sequential([
+  keras.layers.Conv2D(32, 3, input_shape=(64, 64, 3), activation='relu'),
+  keras.layers.Conv2D(32, 3, activation='relu'),
+  keras.layers.MaxPool2D(strides=2),
+  keras.layers.Conv2D(32, 3, activation='relu'),
+  keras.layers.Conv2D(32, 3, activation='relu'),
+  keras.layers.MaxPool2D(strides=2),
+  keras.layers.Conv2D(32, 3, activation='relu'),
+  keras.layers.MaxPool2D(strides=2),
+  keras.layers.Flatten(),
+  keras.layers.Dense(32, activation='relu'),
+  keras.layers.Dense(16, activation='relu'),
+  keras.layers.Dense(2, activation='softmax'),
+])
+model.compile(optimizer=Opt, loss='categorical_crossentropy', metrics=['accuracy'])
+model.fit(x, y, epochs=EPOCHS)</pre>
+<pre>Epoch 1/20  - loss: 2.7821     - acc: 0.4700
+Epoch 4/20  - loss: 0.3760     - acc: 0.9800
+Epoch 20/20 - loss: 3.0814e-05 - acc: 1.0000</pre>
+            <p>
+              <strong>Code:</strong> <a href="https://github.com/shreyas1701/Tensorflow-Keras-Image-Classification" target="_blank" rel="noopener noreferrer">github.com/shreyas1701/Tensorflow-Keras-Image-Classification</a>
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Shreyas Vaidyanath (<span class="mono">tumultuous_shreyas</span>) &middot; Emblem by Prajeeth Nair</p>
+      <div class="footer-social social-svg-row">
+        <a class="social-svg-link" href="mailto:shreyasmailbox17@gmail.com" aria-label="Email shreyasmailbox17@gmail.com" title="Email (shreyasmailbox17@gmail.com)">
+          <i class="svg-icon email" aria-hidden="true"></i>
+        </a>
+        <a class="social-svg-link" href="https://github.com/shreyas1701" target="_blank" rel="noopener noreferrer" aria-label="GitHub (@shreyas1701)" title="GitHub (@shreyas1701)">
+          <i class="svg-icon github" aria-hidden="true"></i>
+        </a>
+        <a class="social-svg-link" href="https://www.linkedin.com/in/shreyasvaidyanath" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (shreyasvaidyanath)" title="LinkedIn (shreyasvaidyanath)">
+          <i class="svg-icon linkedin" aria-hidden="true"></i>
+        </a>
+        <a class="social-svg-link" href="https://www.twitter.com/shreyas1701" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter (@shreyas1701)" title="X / Twitter (@shreyas1701)">
+          <i class="svg-icon twitter" aria-hidden="true"></i>
+        </a>
+          <a class="social-svg-link" href="https://www.threads.com/@tumultuous_shreyas" target="_blank" rel="noopener noreferrer" aria-label="Threads (@tumultuous_shreyas)" title="Threads (@tumultuous_shreyas)">
+            <i class="svg-icon threads" aria-hidden="true"></i>
+          </a>
+        <a class="social-svg-link" href="https://medium.com/@shreyas1701" target="_blank" rel="noopener noreferrer" aria-label="Medium (@shreyas1701)" title="Medium (@shreyas1701)">
+          <i class="svg-icon medium" aria-hidden="true"></i>
+        </a>
+        <a href="/" class="footer-source">Portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

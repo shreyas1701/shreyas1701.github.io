@@ -1,47 +1,545 @@
----
-layout: default
-pagination: 
-  enabled: true
----
-<div class="posts left column-8 fullscreen-on-palm">
-  {% for post in paginator.posts %}
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shreyas Vaidyanath — Senior Data &amp; AI Systems Engineer</title>
+  <meta name="description" content="Senior Data &amp; AI Systems Engineer — Cloud Data Warehousing, Real-Time Streaming Pipelines &amp; AI-Augmented Data Quality.">
+  <meta name="author" content="Shreyas Vaidyanath">
 
-    <article class="post left column-8 fullscreen-on-palm">
-      <h1><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h1>
-      <span class="post-meta">{{ post.date | date: "%b %-d, %Y" }}</span>
-      <div class="entry">
-        {{ post.excerpt }}
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shreyas1701.github.io/">
+  <meta property="og:title" content="Shreyas Vaidyanath — Senior Data &amp; AI Systems Engineer">
+  <meta property="og:description" content="Building reliable cloud data warehouses, real-time streaming pipelines, and AI-augmented data quality systems.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@shreyas1701">
+
+  <link rel="canonical" href="https://shreyas1701.github.io/">
+  <link rel="shortcut icon" type="image/x-icon" href="images/favicon.ico">
+  <link rel="icon" type="image/png" sizes="140x140" href="images/favicon-jekyll-140x140.png">
+  <link rel="apple-touch-icon" href="images/favicon-jekyll-140x140.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = (stored === 'light' || stored === 'dark') ? stored : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <img class="brand-emblem" src="images/favicon-jekyll-140x140.png" alt="shreyas1701 emblem" width="32" height="32">
+        <span>Shreyas Vaidyanath</span>
+        <span class="brand-handle mono">@shreyas1701</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#focus">Focus</a>
+        <a href="projects/">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="blog/">Blog</a>
+        <a href="foodpost/">Food &amp; More</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Future Resume Hook: drop resume.pdf into assets/resume.pdf and uncomment
+        <a class="btn" href="assets/resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+        -->
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme" aria-pressed="false">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span class="theme-label-light">Dark</span>
+          <span class="theme-label-dark">Light</span>
+        </button>
       </div>
+    </div>
+  </header>
 
-      <a href="{{ site.baseurl }}{{ post.url }}" class="read-more">Read More</a>
-    </article>
-  {% endfor %}
-</div>
-{% include side-bar.html %}
-<div class="clearfix"></div>
+  <main id="main-content">
+    <!-- CLEAN EDITORIAL HERO WITH FULL SOCIAL ICON ROW -->
+    <section id="top" class="section hero">
+      <div class="container hero-single">
+        <span class="hero-kicker">Senior Data &amp; AI Systems Engineer &middot; US &amp; India</span>
+        <h1 class="hero-title">
+          Building Reliable Cloud Data &amp; AI Systems.
+        </h1>
+        <p class="hero-bio">
+          Data Engineer with ~6 years at Google and 7.5+ years across Google, Fitbit, and enterprise analytics. I architect production petabyte-scale data warehouses, dimensional star schemas, and real-time CDC streaming pipelines (Cloud Spanner &rarr; Pub/Sub &rarr; BigQuery Storage Write API, Apache Beam / Dataflow, PySpark), alongside automated SQL data contracts, anomaly detection frameworks, and LLM / Gemini API workflows for observability and root-cause triage. M.S. in Computer Science (UNC Charlotte, 2018) with a foundation in full-stack software engineering.
+        </p>
 
+        <div class="hero-links social-svg-row">
+          <a class="social-svg-link" href="mailto:shreyasmailbox17@gmail.com" aria-label="Email shreyasmailbox17@gmail.com" title="Email (shreyasmailbox17@gmail.com)">
+            <i class="svg-icon email" aria-hidden="true"></i>
+          </a>
 
-{% if paginator.total_pages > 1 %}
-<div class="pagination">
-  {% if paginator.previous_page %}
-  <a href="{{ paginator.previous_page_path | relative_url }}">&laquo; Prev</a>
-  {% else %}
-  <span>&laquo; Prev</span>
-  {% endif %} {% for page in (1..paginator.total_pages) %} {% if page == paginator.page %}
-  <em>{{ page }}</em>
-  {% elsif page == 1 %}
-  <a href="{{ paginator.previous_page_path | relative_url }}">{{ page }}</a>
-  {% else %}
-  <a href="{{ site.paginate_path | relative_url | replace: ':num', page }}">{{ page }}</a>
-  {% endif %} {% endfor %} {% if paginator.next_page %}
-  <a href="{{ paginator.next_page_path | relative_url }}">Next &raquo;</a>
-  {% else %}
-  <span>Next &raquo;</span>
-  {% endif %}
-</div>
-{% endif %}
+          <a class="social-svg-link" href="https://github.com/shreyas1701" target="_blank" rel="noopener noreferrer" aria-label="GitHub (@shreyas1701)" title="GitHub (@shreyas1701)">
+            <i class="svg-icon github" aria-hidden="true"></i>
+          </a>
 
+          <a class="social-svg-link" href="https://www.linkedin.com/in/shreyasvaidyanath" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (shreyasvaidyanath)" title="LinkedIn (shreyasvaidyanath)">
+            <i class="svg-icon linkedin" aria-hidden="true"></i>
+          </a>
 
+          <a class="social-svg-link" href="https://www.twitter.com/shreyas1701" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter (@shreyas1701)" title="X / Twitter (@shreyas1701)">
+            <i class="svg-icon twitter" aria-hidden="true"></i>
+          </a>
+          <a class="social-svg-link" href="https://www.threads.com/@tumultuous_shreyas" target="_blank" rel="noopener noreferrer" aria-label="Threads (@tumultuous_shreyas)" title="Threads (@tumultuous_shreyas)">
+            <i class="svg-icon threads" aria-hidden="true"></i>
+          </a>
 
+          <a class="social-svg-link" href="https://medium.com/@shreyas1701" target="_blank" rel="noopener noreferrer" aria-label="Medium (@shreyas1701)" title="Medium (@shreyas1701)">
+            <i class="svg-icon medium" aria-hidden="true"></i>
+          </a>
 
+          <!-- Future Resume Button Hook: uncomment once assets/resume.pdf exists
+          <a class="btn" href="assets/resume.pdf" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+            </svg>
+            <span>Resume</span>
+          </a>
+          -->
+        </div>
+      </div>
+    </section>
 
+    <!-- CORE ENGINEERING FOCUS -->
+    <section id="focus" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">What I Build</span>
+            <h2 class="section-title">Core Engineering Focus</h2>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="focus-index mono">01</span>
+            <h3 class="focus-title">Cloud Data Warehousing</h3>
+            <p class="project-desc">
+              Petabyte-scale BigQuery &amp; GoogleSQL warehouses modeled with conformed star/snowflake schemas, partitioned &amp; clustered tables, and enterprise planning integrations.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="focus-index mono">02</span>
+            <h3 class="focus-title">Real-Time CDC &amp; Streaming</h3>
+            <p class="project-desc">
+              Event-driven ingestion pipelines connecting Cloud Spanner through Pub/Sub, Apache Beam / Dataflow, and PySpark into the BigQuery Storage Write API.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="focus-index mono">03</span>
+            <h3 class="focus-title">AI-Augmented Data Quality</h3>
+            <p class="project-desc">
+              Automated SQL data contracts, validation assertions, statistical anomaly detection, and Python + Gemini API workflows for pipeline observability and root-cause triage.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED & IN-PROGRESS PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Open-Source Engineering</span>
+            <h2 class="section-title">Projects &amp; 2027 Roadmap</h2>
+          </div>
+          <a class="beyond-link" href="projects/">View all projects &rarr;</a>
+        </div>
+
+        <div class="project-ledger">
+          <article class="project-row">
+            <div>
+              <div class="hero-links">
+                <span class="badge badge-amber">In Progress / 2027 Roadmap</span>
+                <span class="badge">100% Synthetic Data</span>
+              </div>
+              <h3 class="project-title">streaming-media-lakehouse-dbt</h3>
+              <p class="project-desc">
+                End-to-end synthetic digital media &amp; subscription lakehouse: Python event generator &rarr; Apache Beam / PySpark streaming ingestion &rarr; BigQuery partitioned and clustered tables &rarr; dbt star-schema dimensional marts &amp; automated dbt data-quality tests.
+              </p>
+            </div>
+            <div class="project-side">
+              <div class="pipeline-flow" aria-label="Pipeline stages">
+                <span>Python Events</span>
+                <span class="arrow">&rarr;</span>
+                <span>Beam / PySpark</span>
+                <span class="arrow">&rarr;</span>
+                <span>BigQuery</span>
+                <span class="arrow">&rarr;</span>
+                <span>dbt Marts &amp; Tests</span>
+              </div>
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">Apache Beam</span>
+                <span class="tag">PySpark</span>
+                <span class="tag">BigQuery</span>
+                <span class="tag">dbt</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-row">
+            <div>
+              <div class="hero-links">
+                <span class="badge badge-amber">In Progress / 2027 Roadmap</span>
+                <span class="badge">100% Synthetic Data</span>
+              </div>
+              <h3 class="project-title">agentic-data-quality-copilot</h3>
+              <p class="project-desc">
+                Lightweight Python data observability &amp; automated root-cause analysis (RCA) agent using the Gemini API to detect pipeline row-count and null-rate anomalies (Z-score / IQR), inspect lineage metadata, and suggest SQL fixes.
+              </p>
+            </div>
+            <div class="project-side">
+              <div class="pipeline-flow" aria-label="Pipeline stages">
+                <span>Z-Score / IQR</span>
+                <span class="arrow">&rarr;</span>
+                <span>Lineage Metadata</span>
+                <span class="arrow">&rarr;</span>
+                <span>Gemini API RCA</span>
+                <span class="arrow">&rarr;</span>
+                <span>SQL Fix</span>
+              </div>
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">Gemini API</span>
+                <span class="tag">SQL</span>
+                <span class="tag">Z-Score / IQR</span>
+                <span class="tag">Observability</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <details class="collapsible-panel">
+          <summary class="collapsible-trigger">
+            <span>Archive / Academic (2017–2018)</span>
+            <span class="collapsible-hint">4 repositories &middot; project &amp; blog links</span>
+          </summary>
+          <div class="collapsible-content">
+            <ul class="archive-list">
+              <li class="archive-item">
+                <div class="archive-head">
+                  <a class="archive-link" href="https://github.com/shreyas1701/HackathonCLT18" target="_blank" rel="noopener noreferrer">HackathonCLT18</a>
+                  <span class="badge badge-accent">Runner-Up, Hack Category (2018)</span>
+                  <div class="archive-links-group">
+                    <a class="archive-post-link" href="projects/#project-1">Project page &rarr;</a>
+                    <a class="archive-post-link" href="/blogs/2018/12/27/HackathonCLT2018/">HackathonCLT18 Post &rarr;</a>
+                    <a class="archive-post-link" href="/blogs/2018/12/11/The-Game-Changer/">The Game Changer &rarr;</a>
+                  </div>
+                </div>
+                <p class="archive-desc">Stepwise and logistic regression modeling on Charlotte datasets for housing affordability &amp; economic mobility.</p>
+              </li>
+              <li class="archive-item">
+                <div class="archive-head">
+                  <a class="archive-link" href="https://github.com/shreyas1701/QVC-Data-Analysis" target="_blank" rel="noopener noreferrer">QVC-Data-Analysis</a>
+                  <div class="archive-links-group">
+                    <a class="archive-post-link" href="projects/#project-2">Project page &rarr;</a>
+                    <a class="archive-post-link" href="/blogs/2019/01/14/Time-Series-Modelling/">Time-Series Modelling Post &rarr;</a>
+                  </div>
+                </div>
+                <p class="archive-desc">ARIMA time-series sales forecasting and social sentiment analysis on retail broadcast &amp; campaign data.</p>
+              </li>
+              <li class="archive-item">
+                <div class="archive-head">
+                  <a class="archive-link" href="https://github.com/shreyas1701/Tensorflow-Keras-Image-Classification" target="_blank" rel="noopener noreferrer">Tensorflow-Keras-Image-Classification</a>
+                  <div class="archive-links-group">
+                    <a class="archive-post-link" href="projects/#project-3">Project page &rarr;</a>
+                    <a class="archive-post-link" href="/blogs/2019/02/17/Image-Classification/">Image Classification Part 1 &rarr;</a>
+                    <a class="archive-post-link" href="/blogs/2019/02/19/Image-Classification-Code/">Part 2 &rarr;</a>
+                  </div>
+                </div>
+                <p class="archive-desc">Convolutional neural network built with tf.keras classifying mountain vs. road bikes.</p>
+              </li>
+              <li class="archive-item">
+                <div class="archive-head">
+                  <a class="archive-link" href="https://github.com/shreyas1701/QueenCityHackathon-Data-Analysis-Challenge" target="_blank" rel="noopener noreferrer">QueenCityHackathon-Data-Analysis-Challenge</a>
+                </div>
+                <p class="archive-desc">Social media information cascade analysis examining trending local narratives in Charlotte.</p>
+              </li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & EDUCATION -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Career Timeline</span>
+            <h2 class="section-title">Experience &amp; Education</h2>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item timeline-featured">
+            <div class="timeline-header">
+              <div>
+                <h3 class="role-title">Data Engineer</h3>
+                <p class="role-org">Google <span class="role-type">&middot; Full-time</span></p>
+              </div>
+              <span class="role-dates">Feb 2021 – Present</span>
+            </div>
+            <ul class="impact-list">
+              <li>Architect and operate real-time CDC and event-driven streaming ingestion pipelines using Cloud Spanner, Pub/Sub, BigQuery Storage Write API, Apache Beam / Dataflow, and PySpark.</li>
+              <li>Design enterprise data warehouses and dimensional star/snowflake schemas in BigQuery and GoogleSQL supporting global hardware operations, reverse logistics, and enterprise planning integrations.</li>
+              <li>Build automated data quality contracts, SQL validation assertions, and anomaly detection frameworks to safeguard analytical reliability across multi-stage pipelines.</li>
+              <li>Develop Python and Gemini API tooling for pipeline observability and automated root-cause triage.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-header">
+              <div>
+                <h3 class="role-title">Data Analyst</h3>
+                <p class="role-org">Fitbit (acquired by Google) <span class="role-type">&middot; Full-time</span></p>
+              </div>
+              <span class="role-dates">Apr 2019 – Feb 2021</span>
+            </div>
+            <ul class="impact-list">
+              <li>Delivered global operations data analytics, automated Python/SQL ETL workflows, operational metrics modeling, and KPI reporting.</li>
+            </ul>
+          </article>
+        </div>
+
+        <details class="collapsible-panel">
+          <summary class="collapsible-trigger">
+            <span>Earlier Experience (2015–2019)</span>
+            <span class="collapsible-hint">5 roles</span>
+          </summary>
+          <div class="collapsible-content">
+            <div class="compact-timeline">
+              <div class="compact-role">
+                <div class="compact-role-head">
+                  <strong>Teaching Assistant, Data Analytics Bootcamp</strong>
+                  <span class="role-dates">Feb 2018 – Oct 2019</span>
+                </div>
+                <div class="compact-role-org">Trilogy Education Services (UNC Charlotte &amp; UC Berkeley)</div>
+                <p>250+ hours of in-class instruction across Python, SQL, JavaScript (D3.js, Leaflet.js), APIs, statistics, ML, and Git.</p>
+              </div>
+
+              <div class="compact-role">
+                <div class="compact-role-head">
+                  <strong>ITDS Testing Analyst - Sr</strong>
+                  <span class="role-dates">Sep 2018 – Nov 2018</span>
+                </div>
+                <div class="compact-role-org">TIAA &middot; Charlotte, NC</div>
+                <p>FinTech process automation, OCR/image text extraction, and reporting.</p>
+              </div>
+
+              <div class="compact-role">
+                <div class="compact-role-head">
+                  <strong>Software Developer Intern</strong>
+                  <span class="role-dates">Sep 2017 – Dec 2017</span>
+                </div>
+                <div class="compact-role-org">International Thermodyne</div>
+                <p>Web development with AngularJS, Spring Boot (Thymeleaf), and Python status automation on Raspberry Pi.</p>
+              </div>
+
+              <div class="compact-role">
+                <div class="compact-role-head">
+                  <strong>Graduate Research Assistant</strong>
+                  <span class="role-dates">Jun 2017 – Aug 2017</span>
+                </div>
+                <div class="compact-role-org">UNC Charlotte (Dept. of Visualization Center)</div>
+                <p>Web scraping, text preprocessing, and medical/forum dataset extraction for research analysis.</p>
+              </div>
+
+              <div class="compact-role">
+                <div class="compact-role-head">
+                  <strong>Assistant System Engineer</strong>
+                  <span class="role-dates">Sep 2015 – Mar 2016</span>
+                </div>
+                <div class="compact-role-org">Tata Consultancy Services (TCS) &middot; Bangalore</div>
+                <p>SAP Basis training and enterprise risk management solutions.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <div class="grid-2 education-grid">
+          <div class="card">
+            <div class="edu-header">
+              <h3>M.S. in Computer Science</h3>
+              <span class="role-dates">2016 – May 2018</span>
+            </div>
+            <p class="edu-org">University of North Carolina at Charlotte</p>
+            <p class="edu-note">HackathonCLT18 (2018) — Runner-Up, Hack Category (Charlotte economic mobility &amp; housing affordability regression modeling)</p>
+          </div>
+
+          <div class="card">
+            <div class="edu-header">
+              <h3>B.E. in Computer Engineering</h3>
+              <span class="role-dates">2011 – 2015</span>
+            </div>
+            <p class="edu-org">SIES Graduate School of Technology</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECH STACK MATRIX -->
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Technical Depth</span>
+            <h2 class="section-title">Tech Stack Matrix</h2>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3 class="stack-category">Cloud Data &amp; Warehousing</h3>
+            <div class="tag-row">
+              <span class="tag">BigQuery</span>
+              <span class="tag">GoogleSQL</span>
+              <span class="tag">BigQuery Storage Write API</span>
+              <span class="tag">Cloud Spanner</span>
+              <span class="tag">Star / Snowflake Schemas</span>
+              <span class="tag">dbt</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 class="stack-category">Streaming &amp; Compute</h3>
+            <div class="tag-row">
+              <span class="tag">Pub/Sub</span>
+              <span class="tag">Apache Beam / Dataflow</span>
+              <span class="tag">PySpark</span>
+              <span class="tag">CDC Pipelines</span>
+              <span class="tag">Python</span>
+              <span class="tag">SQL</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 class="stack-category">Data Quality &amp; AI Tooling</h3>
+            <div class="tag-row">
+              <span class="tag">SQL Data Contracts</span>
+              <span class="tag">Validation Assertions</span>
+              <span class="tag">Anomaly Detection (Z-Score / IQR)</span>
+              <span class="tag">Gemini API</span>
+              <span class="tag">Observability &amp; RCA</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 class="stack-category">Full-Stack &amp; Foundations</h3>
+            <div class="tag-row">
+              <span class="tag">Git</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">Django</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">AngularJS</span>
+              <span class="tag">D3.js / Leaflet.js</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WRITING, PROJECTS & KITCHEN -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Writing, Projects &amp; Kitchen</span>
+            <h2 class="section-title">Explore More</h2>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <a class="card beyond-card" href="projects/">
+            <div>
+              <h3 class="stack-category">Projects</h3>
+              <p class="project-desc">
+                Original project write-ups for HackathonCLT18, QVC Time-Series Modeling, and TF/Keras CNNs, alongside 2027 roadmap builds.
+              </p>
+            </div>
+            <span class="beyond-link">View projects &rarr;</span>
+          </a>
+
+          <a class="card beyond-card" href="/blog/">
+            <div>
+              <h3 class="stack-category">Blog</h3>
+              <p class="project-desc">
+                Chronological posts from my Jekyll site &ldquo;built brick by brick&rdquo;&mdash;from <em>Hello World</em> (#DataKnight) and <em>The Game Changer</em> to <em>HACKATHONCLT MMXVIII</em>, ARIMA time-series modeling, and <code>tf.keras</code> CNNs.
+              </p>
+            </div>
+            <span class="beyond-link">Read blog posts &rarr;</span>
+          </a>
+
+          <a class="card beyond-card" href="foodpost/">
+            <div>
+              <h3 class="stack-category">Food and More</h3>
+              <p class="project-desc">
+                Vegetarian cooking experiments and comfort dishes recreated from scratch—Mumbai-style Pav Bhaji, Raw Banana Stir-Fry, and Dal Makhani.
+              </p>
+            </div>
+            <span class="beyond-link">Browse kitchen notes &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Shreyas Vaidyanath (<span class="mono">tumultuous_shreyas</span>) &middot; Emblem by Prajeeth Nair</p>
+      <div class="footer-social social-svg-row">
+        <a class="social-svg-link" href="mailto:shreyasmailbox17@gmail.com" aria-label="Email shreyasmailbox17@gmail.com" title="Email (shreyasmailbox17@gmail.com)">
+          <i class="svg-icon email" aria-hidden="true"></i>
+        </a>
+        <a class="social-svg-link" href="https://github.com/shreyas1701" target="_blank" rel="noopener noreferrer" aria-label="GitHub (@shreyas1701)" title="GitHub (@shreyas1701)">
+          <i class="svg-icon github" aria-hidden="true"></i>
+        </a>
+        <a class="social-svg-link" href="https://www.linkedin.com/in/shreyasvaidyanath" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (shreyasvaidyanath)" title="LinkedIn (shreyasvaidyanath)">
+          <i class="svg-icon linkedin" aria-hidden="true"></i>
+        </a>
+        <a class="social-svg-link" href="https://www.twitter.com/shreyas1701" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter (@shreyas1701)" title="X / Twitter (@shreyas1701)">
+          <i class="svg-icon twitter" aria-hidden="true"></i>
+        </a>
+          <a class="social-svg-link" href="https://www.threads.com/@tumultuous_shreyas" target="_blank" rel="noopener noreferrer" aria-label="Threads (@tumultuous_shreyas)" title="Threads (@tumultuous_shreyas)">
+            <i class="svg-icon threads" aria-hidden="true"></i>
+          </a>
+        <a class="social-svg-link" href="https://medium.com/@shreyas1701" target="_blank" rel="noopener noreferrer" aria-label="Medium (@shreyas1701)" title="Medium (@shreyas1701)">
+          <i class="svg-icon medium" aria-hidden="true"></i>
+        </a>
+        <a href="https://github.com/shreyas1701/shreyas1701.github.io" target="_blank" rel="noopener noreferrer" class="footer-source">Source</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

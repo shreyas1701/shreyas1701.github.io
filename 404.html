@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Page Not Found | Shreyas Vaidyanath</title>
+  <link rel="shortcut icon" type="image/x-icon" href="/images/favicon.ico">
+  <link rel="icon" type="image/png" sizes="140x140" href="/images/favicon-jekyll-140x140.png">
+  <link rel="apple-touch-icon" href="/images/favicon-jekyll-140x140.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = (stored === 'light' || stored === 'dark') ? stored : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img class="brand-emblem" src="/images/favicon-jekyll-140x140.png" alt="shreyas1701 emblem" width="32" height="32">
+        <span>Shreyas Vaidyanath</span>
+        <span class="brand-handle mono">@shreyas1701</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/#focus">Focus</a>
+        <a href="/projects/">Projects</a>
+        <a href="/#experience">Experience</a>
+        <a href="/blog/">Blog</a>
+        <a href="/foodpost/">Food &amp; More</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme" aria-pressed="false">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span class="theme-label-light">Dark</span>
+          <span class="theme-label-dark">Light</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="not-found">
+    <div class="container not-found-inner">
+      <span class="badge badge-accent">404</span>
+      <h1 class="hero-title">Page not found</h1>
+      <p class="project-desc">The link you followed doesn't exist here anymore. Jump back to the main portfolio, blog, or kitchen notes below.</p>
+      <div class="hero-links">
+        <a class="btn btn-primary" href="/">Portfolio</a>
+        <a class="btn" href="/projects/">Projects</a>
+        <a class="btn" href="/blog/">Blog</a>
+        <a class="btn" href="/foodpost/">Food &amp; More</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Shreyas Vaidyanath (<span class="mono">tumultuous_shreyas</span>) &middot; Emblem by Prajeeth Nair</p>
+      <div class="footer-social social-svg-row">
+        <a class="social-svg-link" href="mailto:shreyasmailbox17@gmail.com" aria-label="Email shreyasmailbox17@gmail.com" title="Email (shreyasmailbox17@gmail.com)">
+          <i class="svg-icon email" aria-hidden="true"></i>
+        </a>
+        <a class="social-svg-link" href="https://github.com/shreyas1701" target="_blank" rel="noopener noreferrer" aria-label="GitHub (@shreyas1701)" title="GitHub (@shreyas1701)">
+          <i class="svg-icon github" aria-hidden="true"></i>
+        </a>
+        <a class="social-svg-link" href="https://www.linkedin.com/in/shreyasvaidyanath" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (shreyasvaidyanath)" title="LinkedIn (shreyasvaidyanath)">
+          <i class="svg-icon linkedin" aria-hidden="true"></i>
+        </a>
+        <a class="social-svg-link" href="https://www.twitter.com/shreyas1701" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter (@shreyas1701)" title="X / Twitter (@shreyas1701)">
+          <i class="svg-icon twitter" aria-hidden="true"></i>
+        </a>
+          <a class="social-svg-link" href="https://www.threads.com/@tumultuous_shreyas" target="_blank" rel="noopener noreferrer" aria-label="Threads (@tumultuous_shreyas)" title="Threads (@tumultuous_shreyas)">
+            <i class="svg-icon threads" aria-hidden="true"></i>
+          </a>
+        <a class="social-svg-link" href="https://medium.com/@shreyas1701" target="_blank" rel="noopener noreferrer" aria-label="Medium (@shreyas1701)" title="Medium (@shreyas1701)">
+          <i class="svg-icon medium" aria-hidden="true"></i>
+        </a>
+        <a href="/" class="footer-source">Portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
